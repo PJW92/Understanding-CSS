@@ -1,12 +1,32 @@
 body {
-  font-family: Arial, sans-serif;
-  background-color: white;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-size: medium;
+  background-color: rgb(108, 62, 216);
+  /* Adjusted font and color */ 
 }
 
 .card {
-  /* Add border, padding, color, etc. */
+ border: 40px;
+ border-color: rgb(23, 166, 118);
+ padding: 20px; 
+ /* Adjusted border, padding and colors */
+ width: 50%;
+ max-width: 500px;
+ /* Responsive Addition to adjust width of cards on screen */ 
 }
 
 button {
+  border-radius: 7px;
   /* Add hover color or border-radius */
+}
+
+button:hover {
+  color: chartreuse;
+  /* Added hover color change to buttons */
+}
+
+#bar {
+background-color: cadetblue;
+font-family: Georgia, 'Times New Roman', Times, serif;
+/* Added id to 2nd card for experiment */
 }
